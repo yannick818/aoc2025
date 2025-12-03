@@ -27,8 +27,8 @@ macro_rules! measure {
 
 fn main() {
     let input = read_file("input/1.txt");
-    measure!("1.2", d1_id_check::part_two(&input));
-    measure!("1.1", d1_id_check::part_one(&input));
+    // measure!("1.2", d1_secret_entrance::part_two(&input));
+    measure!("1.1", d1_secret_entrance::part_one(&input));
 }
 
 fn read_file(path: &str) -> String {
